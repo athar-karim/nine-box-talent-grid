@@ -1,6 +1,6 @@
 # Methodology and Validation
 
-## Decision this demo supports
+## Decision This Demo Supports
 
 Explore a synthetic nine-box talent grid and the weighting used in calibration.
 
@@ -10,10 +10,10 @@ Select a grid cell and inspect how weight changes affect the view.
 
 Check the summary against an underlying row or detailed panel before interpreting it. For a scenario control, change one assumption at a time so the effect is traceable.
 
-## Data and limits
+## Data and Limits
 
 The website describes this as an illustrative demo. This release packages the already served browser implementation and its sample fixtures, not an internal workbook, native build, or production dataset. This does not validate the underlying people measures or prescribe employment decisions.
 
-## Technical notes
+## Technical Notes
 
 Start a local static server as shown in the README. The entry point is index.html, with no back-end service in this release. The site may request Google Fonts; it does not include the portfolio analytics script or collect portfolio GA events. Browser storage, where used by the demo, is local to the browser.
