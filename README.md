@@ -35,6 +35,16 @@ A nine-box grid usually rests on a manager's impression of potential and stops a
 
 **Screens in the Demo:** Grid and Budget · Departments · Borderline and Checks · About
 
+## KPIs Covered
+
+| KPI | What It Measures |
+| --- | --- |
+| **Potential Score (0–100)** | A weighted score from nine potential factors, scaled to total 100%. |
+| **Share of People by Box** | The share of people in each of the nine boxes by potential and performance. |
+| **Budget Points and Budget a Head** | Budget points assigned to each box and the resulting budget per person. |
+| **High-Potential and High-Performance Shares** | By department and team, the share of people rated high potential or high performance. |
+| **Average Potential Score by Department** | The average potential score for each department and team, with flags for rating-standard problems. |
+
 ## How It Works
 
 ```text

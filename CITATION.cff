@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this system or method, please cite it as below."
+type: software
+title: "Nine-Box Talent Grid with Budget Weights"
+authors:
+  - family-names: "Karim"
+    given-names: "Athar"
+repository-code: "https://github.com/athar-karim/nine-box-talent-grid"
+url: "https://athar-karim.github.io/nine-box-talent-grid/"
+license: "MIT"
+version: "1.0.0"
+date-released: "2026-12-18"
